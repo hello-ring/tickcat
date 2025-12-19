@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PopCat",
+  title: "TickCat",
   description: "Connecting You and Me, Sharing Life",
 };
 

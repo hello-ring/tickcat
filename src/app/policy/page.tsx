@@ -7,7 +7,7 @@ const PrivacyPolicy = () => {
       <section className="mb-8">
         <h2 className="text-2xl font-semibold mb-4">1. Introduction</h2>
         <p className="text-base">
-          Welcome to PopCat (the &quot;App&quot;). We value your privacy and are committed to protecting your personal information in compliance with applicable data protection laws. Please read this Privacy Policy carefully to understand how we collect, use, store, and protect your personal information.
+          Welcome to TickCat (the &quot;App&quot;). We value your privacy and are committed to protecting your personal information in compliance with applicable data protection laws. Please read this Privacy Policy carefully to understand how we collect, use, store, and protect your personal information.
         </p>
         <p className="text-base mt-4">
           By accessing or using the App, you agree to the collection and use of your personal information as described in this Privacy Policy.
@@ -100,17 +100,17 @@ const PrivacyPolicy = () => {
       <section className="mb-8">
         <h2 className="text-2xl font-semibold mb-4">9. Prevention Measures for Child Sexual Abuse and Exploitation (CSAE)</h2>
         <p className="text-base">
-          PopCat is committed to protecting children from any form of sexual abuse or exploitation. We have implemented the following measures to ensure a safe environment for all users:
+          TickCat is committed to protecting children from any form of sexual abuse or exploitation. We have implemented the following measures to ensure a safe environment for all users:
         </p>
         <ul className="list-disc list-inside mt-4 text-base">
           <li>
-            <strong>Content Detection and Review:</strong> PopCat uses manual content review processes to detect and remove any content that may involve child sexual abuse or exploitation. Upon detection of such content, we take immediate action, including content removal and permanent banning of the involved account.
+            <strong>Content Detection and Review:</strong> TickCat uses manual content review processes to detect and remove any content that may involve child sexual abuse or exploitation. Upon detection of such content, we take immediate action, including content removal and permanent banning of the involved account.
           </li>
           <li className="mt-2">
             <strong>User Reporting and Handling:</strong> We provide users with reporting features that allow them to report inappropriate content directly from feed posts and user profile pages. Once a report is received, we promptly investigate and take appropriate action.
           </li>
           <li className="mt-2">
-            <strong>Privacy Protection:</strong> PopCat adheres to strict privacy protection policies, especially when it comes to minors. We ensure that personal information of minors is not misused or publicly disclosed.
+            <strong>Privacy Protection:</strong> TickCat adheres to strict privacy protection policies, especially when it comes to minors. We ensure that personal information of minors is not misused or publicly disclosed.
           </li>
           <li className="mt-2">
             <strong>Collaboration and Legal Responsibility:</strong> We actively collaborate with global organizations dedicated to preventing child exploitation. In cases of illegal activities, we report such incidents to the relevant law enforcement agencies.
